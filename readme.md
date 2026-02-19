@@ -37,15 +37,12 @@ This plugin automates the tedious process of:
 • Safety First: The script saves your current work, performs the "destruction" in a temporary state, and immediately reloads your original file.
 
 # Installation
-1. Download the `clean_blend_export.py` file.
-
-2. Open Blender and go to Edit > Preferences.
-
-3. Select the Add-ons tab and click Install....
-
-4. Select the downloaded `.py` file.
-
-5. Search for "Clean Blend Export" in the list and check the box to activate it.
+1. Go to the [releases page](https://github.com/prise-3d/clean-blender-export/releases).
+2. Download the latest `clean_blend_export.zip` file.
+3. Open Blender and go to `Edit > Preferences`.
+4. Select the `Add-ons` tab and click `Install...`.
+5. Select the downloaded `.zip` file.
+6. Search for "Clean Blend Export" in the list and check the box to activate it.
 
 # How to Use
 1. Prepare your scene (Geometry Nodes, Modifiers, etc.).
